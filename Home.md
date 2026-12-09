@@ -1,5 +1,5 @@
 > **Язык / Language**
-> [**Русский**](Home) | [English](README.en) | [Português](README.pt) | [Deutsch](README.de) | [中文](README.zh) | [한국어](README.ko)
+> [**Русский**](Home) | [English](README.en)
 
 Мощное управление регионами поверх **WorldGuard** для серверов **Paper / Leaf (api 26.2)**.
 
