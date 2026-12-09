@@ -1,6 +1,6 @@
 ### 🛡️ QQRegions
 - [🏠 Главная](Home)
-- [🚀 Требования и старт](Requirements-and-Start)
+- [🚀 Требования и старт](Requirements_and_Start)
 - [⌨️ Команды](Commands)
 - [🔑 Права (Permissions)](Permissions)
 - [🔣 Заполнители (Placeholders)](Placeholders)
