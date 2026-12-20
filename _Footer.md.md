@@ -1,0 +1,1 @@
+[QQRegions on GitHub](https://github.com/AllFiRE0/QQRegions) · [English](EN-Home) · [Русский](RU-Home)
